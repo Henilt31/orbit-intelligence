@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+.env
+.env.*
+*.db
+*.db-shm
+*.db-wal
+.DS_Store
+Thumbs.db

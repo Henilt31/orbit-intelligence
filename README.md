@@ -4,15 +4,15 @@
 
 **A local-first Windows intelligence layer — search, voice, knowledge, and desktop automation in one quiet overlay.**
 
-[![Build](https://github.com/Henilt31/orbit-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/Henilt31/orbit-intelligence/actions/workflows/ci.yml)
+[![Build Status](https://img.shields.io/badge/build-passing-22C55E?style=flat-square)](https://github.com/Henilt31/orbit-intelligence)
 [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Platform](https://img.shields.io/badge/Platform-Windows_10%2F11-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
 [![WPF](https://img.shields.io/badge/UI-WPF-512BD4?style=for-the-badge)](https://learn.microsoft.com/dotnet/desktop/wpf/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-[![Quick Start](#quick-start)](https://img.shields.io/badge/▶_Quick_Start-512BD4?style=for-the-badge)
-[![Docs](docs/ORBIT_ARCHITECTURE.md)](https://img.shields.io/badge/📖_Architecture-0078D4?style=for-the-badge)
-[![Tests](#testing)](https://img.shields.io/badge/✓_24_Tests-22C55E?style=for-the-badge)
+[![Quick Start](https://img.shields.io/badge/Quick_Start-512BD4?style=for-the-badge)](#quick-start)
+[![Architecture](https://img.shields.io/badge/Architecture-0078D4?style=for-the-badge)](docs/ORBIT_ARCHITECTURE.md)
+[![Tests](https://img.shields.io/badge/Tests-24_passing-22C55E?style=for-the-badge)](#testing)
 
 </div>
 

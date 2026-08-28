@@ -1,0 +1,43 @@
+<Window x:Class="Orbit.Shell.Windows.SpotlightWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Orbit Spotlight"
+        Width="720" Height="468"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ShowInTaskbar="False"
+        Topmost="True"
+        ResizeMode="NoResize">
+    <Border CornerRadius="22" BorderThickness="1" Margin="16">
+        <Border.Background>
+            <SolidColorBrush Color="#F20C111A"/>
+        </Border.Background>
+        <Border.BorderBrush>
+            <SolidColorBrush Color="#55A8E8F0"/>
+        </Border.BorderBrush>
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="32" ShadowDepth="0" Opacity="0.5"/>
+        </Border.Effect>
+        <DockPanel Margin="18">
+            <TextBlock DockPanel.Dock="Top" Text="ORBIT SEARCH" FontSize="11" FontWeight="SemiBold"
+                       Foreground="#8FD5DE" Margin="8,4,8,10"/>
+            <TextBox x:Name="QueryBox" DockPanel.Dock="Top" Height="48" FontSize="22" FontWeight="Light"
+                     Foreground="#F4F7FB" Background="#22000000" BorderThickness="0"
+                     Padding="14,10" CaretBrush="#7EE7F2"
+                     TextChanged="QueryBox_OnTextChanged" KeyDown="QueryBox_OnKeyDown"/>
+            <ListBox x:Name="Results" Margin="0,12,0,0" Background="Transparent" BorderThickness="0"
+                     Foreground="#F4F7FB" FontSize="15"
+                     MouseDoubleClick="Results_OnMouseDoubleClick">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Margin="8,6">
+                            <TextBlock Text="{Binding Title}" FontSize="16"/>
+                            <TextBlock Text="{Binding Kind}" Foreground="#8A96A8" FontSize="11"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </DockPanel>
+    </Border>
+</Window>

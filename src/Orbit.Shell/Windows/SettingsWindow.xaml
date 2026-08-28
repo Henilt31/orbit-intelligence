@@ -1,0 +1,13 @@
+<Window x:Class="Orbit.Shell.Windows.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Orbit Settings"
+        Width="760" Height="560"
+        Background="#0B1018"
+        WindowStartupLocation="CenterScreen">
+    <DockPanel>
+        <TextBlock DockPanel.Dock="Top" Text="Orbit Settings" Margin="24,20,24,8"
+                   FontSize="22" Foreground="#F4F7FB" FontWeight="SemiBold"/>
+        <TextBlock x:Name="Body" Margin="24" Foreground="#C5CDD8" TextWrapping="Wrap" FontSize="14"/>
+    </DockPanel>
+</Window>
